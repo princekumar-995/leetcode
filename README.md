@@ -3,7 +3,7 @@
 I am actively solving Data Structures & Algorithms problems on LeetCode to prepare for software engineering interviews.
 
 ## 📊 My Progress
-- 🔥 400+ problems solved  
+- 🔥 500+ problems solved  
 - 💪 Strong in Arrays, Strings, Linked List, Stack, Queue, Recursion, Sliding Window  
 - 🎯 Target: 1000+ problems before placements  
 
